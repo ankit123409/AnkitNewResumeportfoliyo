@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>Ankit Patel | React Native Developer</title>
+<style>
+:root{color-scheme:dark;--bg:#000;--surface:#0f0f12;--line:#222229;--text:#e8e8ec;--muted:#9a9aa6;--accent:#4f9dff;--accent2:#8b7bff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:rgba(0,0,0,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+nav b{letter-spacing:.5px}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;font-size:14px;color:var(--muted);overflow-x:auto}
+nav ul a:hover{color:var(--text)}
+.hero{padding:90px 0 70px}
+.hero small{color:var(--accent);font-weight:600;letter-spacing:2px;text-transform:uppercase;font-size:13px}
+.hero h1{font-size:clamp(40px,8vw,72px);line-height:1.05;margin:12px 0}
+.hero h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:600px;color:var(--muted);font-size:18px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{padding:11px 22px;border-radius:999px;border:1px solid var(--line);font-weight:600;font-size:15px}
+.btn.p{background:linear-gradient(90deg,var(--accent),var(--accent2));border:0;color:#000}
+.btn:hover{transform:translateY(-2px)}
+section{padding:60px 0;border-top:1px solid var(--line)}
+h2{font-size:30px;margin:0 0 28px}
+h2::after{content:"";display:block;width:48px;height:3px;margin-top:10px;background:var(--accent);border-radius:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{margin:0 0 10px;font-size:15px;color:var(--accent)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{font-size:13px;padding:4px 12px;border-radius:999px;border:1px solid var(--line);color:var(--text)}
+.job{position:relative;padding-left:24px;border-left:2px solid var(--line)}
+.job::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.job h3{margin:0;font-size:20px}
+.job .meta{color:var(--muted);font-size:14px;margin-bottom:18px}
+.proj{margin-bottom:16px}
+.proj h4{margin:0 0 10px;font-size:18px}
+.proj ul{margin:0;padding-left:18px;color:var(--muted);font-size:15px}
+.proj li{margin-bottom:6px}
+.proj .tags{margin-top:14px}
+.edu p{margin:4px 0;color:var(--muted)}
+.contact{text-align:center}
+.contact h2::after{margin-inline:auto}
+.contact p{color:var(--muted);max-width:520px;margin:0 auto 24px}
+footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+.resume .card{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.resume .card p{margin:4px 0 0;color:var(--muted);font-size:15px}
+.resume .card h3{margin:0;font-size:20px;color:var(--text)}
+button.btn{font:inherit;font-weight:600;font-size:15px;color:#000;cursor:pointer}
+@media(max-width:640px){nav b{display:none}.hero{padding:60px 0 40px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>ANKIT PATEL</b>
+<ul><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li><li><a href="#resume">Resume</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<header class="hero"><div class="wrap">
+<small>Hello, I’m</small>
+<h1>Ankit <span>Patel</span></h1>
+<p>Mobile App Developer (React Native | Android | iOS) based in Ahmedabad, India.</p>
+<div class="btns"><a class="btn p" href="#projects">View my work</a><a class="btn" href="#contact">Get in touch</a></div>
+</div></header>
+
+<section id="about"><div class="wrap">
+<h2>About</h2>
+<p style="max-width:720px;color:var(--muted)">React Native developer with 4+ years of experience building and shipping cross-platform apps for ride-hailing, warehouse and workforce management. I’m strong in real-time systems with Socket.io, native module integration and multi-client app architecture.</p>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2>Skills</h2>
+<div class="grid">
+<div class="card"><h3>Languages</h3><div class="tags"><span>JavaScript (ES6+)</span><span>TypeScript</span></div></div>
+<div class="card"><h3>Mobile</h3><div class="tags"><span>React Native</span><span>Android Studio</span><span>Xcode</span><span>Native Modules</span></div></div>
+<div class="card"><h3>State &amp; Real-time</h3><div class="tags"><span>Redux</span><span>Socket.io</span><span>Pusher</span><span>Firebase</span></div></div>
+<div class="card"><h3>Monitoring</h3><div class="tags"><span>Sentry</span><span>Datadog</span></div></div>
+<div class="card"><h3>Release &amp; Tools</h3><div class="tags"><span>AppCenter</span><span>Google Play Console</span><span>App Store Connect</span><span>Git</span><span>GitHub</span></div></div>
+</div></div></section>
+
+<section id="experience"><div class="wrap">
+<h2>Experience</h2>
+<div class="job">
+<h3>React Native Developer, Peerbits Solutions Pvt. Ltd.</h3>
+<div class="meta">May 2022 – Present · Ahmedabad, India</div>
+<p style="color:var(--muted);margin:0">Building production mobile apps across taxi dispatch, warehouse operations and employee management. See the projects below for details.</p>
+</div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<h2>Projects</h2>
+
+<div class="card proj"><h4>Yelowsoft Taxi Dispatch Service</h4><ul>
+<li>Built a multi-brand React Native setup using RN Config, Android flavors and iOS schemes to generate multiple client apps from one codebase, each with its own logo, splash screen and theme.</li>
+<li>Built a dynamic feature-flag system using a remote config API and silent updates, enabling client-specific features and A/B rollouts (payments, pricing models, ride types) without app releases.</li>
+<li>Implemented real-time driver–user tracking and in-app chat using Google Maps API and Socket.io, with vehicle location updates every 5 seconds.</li>
+<li>Developed a native Android module to improve location accuracy and reliability.</li>
+<li>Monitored and resolved critical issues using Sentry and Datadog, minimizing downtime.</li>
+<li>Used Redux for state management to improve performance and scalability.</li></ul>
+<div class="tags"><span>React Native</span><span>Redux</span><span>Socket.io</span><span>Google Maps</span><span>Sentry</span><span>Datadog</span></div></div>
+
+<div class="card proj"><h4>Warehouse Management System (WMS)</h4><ul>
+<li>Designed and built a warehouse management mobile app in React Native with end-to-end RFID and barcode tracking.</li>
+<li>Integrated the Chainway C72 (UHF RFID) scanner SDK, with custom hooks for connect/reconnect, trigger events and real-time read handling.</li>
+<li>Implemented role-based access, secure login and activity logs; optimized the UI for glove-friendly, high-contrast use on rugged industrial devices.</li>
+<li>Built reusable components for tag info, scan sessions and bulk scanning, improving the scan-to-confirm flow to reduce mis-picks and scan errors.</li>
+<li>Integrated core APIs (assign pallet, move stock, confirm pick/pack/ship) with the backend team for real-time inventory accuracy.</li></ul>
+<div class="tags"><span>React Native</span><span>RFID SDK</span><span>Barcode</span><span>Role-based access</span></div></div>
+
+<div class="card proj"><h4>Employee &amp; Project Management System (PMS)</h4><ul>
+<li>Built a system for leave requests, attendance tracking, partial leave and work-from-home (WFH) management.</li>
+<li>Designed a project management module covering sprints, tasks, backlogs and release workflows.</li>
+<li>Implemented role-based access and permissions across employee and project modules.</li>
+<li>Delivered an intuitive UI with real-time updates using Firebase.</li></ul>
+<div class="tags"><span>React Native</span><span>Firebase</span><span>Role-based access</span></div></div>
+</div></section>
+
+<section id="education"><div class="wrap edu">
+<h2>Education</h2>
+<div class="card"><h3>Bachelor of Engineering in Information Technology</h3>
+<p>L.D. College of Engineering (Gujarat Technological University), Ahmedabad</p>
+<p>2017 – 2021 · CGPI: 7.34</p></div>
+</div></section>
+
+<section id="resume" class="resume"><div class="wrap">
+<h2>Resume</h2>
+<div class="card"><div><h3>Ankit Patel – Mobile App Developer</h3><p>PDF · 1 page · React Native | Android | iOS</p></div>
+<button class="btn p" id="dl" type="button">Download Resume</button></div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<h2>Contact</h2>
+<p>Open to new opportunities. Feel free to reach out.</p>
+<div class="btns" style="justify-content:center">
+<a class="btn p" href="mailto:abpatel147@gmail.com">abpatel147@gmail.com</a>
+<a class="btn" href="tel:+919099359409">+91-9099359409</a>
+<a class="btn" href="https://www.linkedin.com/in/ankit-patel-005668176/" target="_blank" rel="noopener">LinkedIn</a></div>
+</div></section>
+
+<footer>© 2026 Ankit Patel</footer>
+<script>
+(function(){
+var DATA="JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUiAvRjMgNCAwIFIKPj4KZW5kb2JqCjIgMCBvYmoKPDwKL0Jhc2VGb250IC9IZWx2ZXRpY2EgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YxIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKMyAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYS1Cb2xkIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMiAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjQgMCBvYmoKPDwKL0Jhc2VGb250IC9IZWx2ZXRpY2EtQm9sZE9ibGlxdWUgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YzIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNSAwIG9iago8PAovQ29udGVudHMgOSAwIFIgL01lZGlhQm94IFsgMCAwIDU5NS4yNzU2IDg0MS44ODk4IF0gL1BhcmVudCA4IDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAvVHJhbnMgPDwKCj4+IAogIC9UeXBlIC9QYWdlCj4+CmVuZG9iago2IDAgb2JqCjw8Ci9QYWdlTW9kZSAvVXNlTm9uZSAvUGFnZXMgOCAwIFIgL1R5cGUgL0NhdGFsb2cKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0F1dGhvciAoQW5raXQgUGF0ZWwpIC9DcmVhdGlvbkRhdGUgKEQ6MjAyNjEyMDcxNjQ0NTArMDAnMDAnKSAvQ3JlYXRvciAoXCh1bnNwZWNpZmllZFwpKSAvS2V5d29yZHMgKCkgL01vZERhdGUgKEQ6MjAyNjEyMDcxNjQ0NTArMDAnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExhYiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAoXCh1bnNwZWNpZmllZFwpKSAvVGl0bGUgKEFua2l0IFBhdGVsIC0gUmVzdW1lKSAvVHJhcHBlZCAvRmFsc2UKPj4KZW5kb2JqCjggMCBvYmoKPDwKL0NvdW50IDEgL0tpZHMgWyA1IDAgUiBdIC9UeXBlIC9QYWdlcwo+PgplbmRvYmoKOSAwIG9iago8PAovRmlsdGVyIFsgL0FTQ0lJODVEZWNvZGUgL0ZsYXRlRGVjb2RlIF0gL0xlbmd0aCAzMDU0Cj4+CnN0cmVhbQpHYiIvKWdOKSUuJnEwTFVvW0IqXSw+bCpFUGFIYCFhLVZXMU5vUHRcUmI5MSo1VTdUdStwZVxZZz5mPTJxIUE4PVUpZjA7RE5cOkI8UVw9PWAhXGkjNHVkcy9POVtFO0gxbGBYIVBGbD1uRCIsbExcVlJxT1lfVWItKE41QHJdJ0pLNCVDR2YtPV5bTE5NY0lSPz8jaFgkUlBvQE5maVdyK2ZOcCdbY1RGZj9ySXEkbVhtYSNgV01qJW1OI1pKXFg6Oy1uYmhiRSJqQjNKciEyTlQ9OFtFdGpaJSgjMz9FSiYsX1g0WTReSSZsYGNhSixtSUlBYUxtNWdJRnBrNUdRRFxjSCgjOEg8RXUjXylAUmYtbnBePCxSNnFOTyEtaDIodG86a2o8N2FwTV0qYWVMOmspcU1AXUQxWEwhRklpTzZGXj1CTmxHdHBwYykxTFAyX2hMTTszb2lONGo0VklkQDJHMzgvZiRrTWk5MVwkWWdGbEBfSFJjZF9AV3BnRG5ZSVpDQy80UTdTc1g4KEBiU29XI19oNktuZWwrJnEvZG4jayRwIU4+Y0IqXjFSJiZAY2ZyN0g5YFZjSyZbJj5nLz1oVDxDMXE9MlQpIVJNQF42cDxkQFpPPmAmbEFRWC1cRnI4RjRcIj46aD48Z2BHbVlCMF5aKEpKMEM/VTlqJ3RnZjI1X1hyUzBXUERXWkdBXFJHaywoUmYlVCEwcCtOJWJrQT9eKyxxO20mJjdCO3Iic1xdTi0jYm1VUUhNX208WFo9aXAxXTJdWnRjPSgrZV5mY2MmRE9SIUYubj9gV1knMGpGVHMzNHVsOEYmSi09R1RxL3BIbW5QL2I7WzlIQ2J1QCEzdEIuV01TbnFJR1BoJ15SMmV1V0wuQDpYTkNNMGhta19McS1JOk9SPltHX0w6Wk8yOHBTLiM4KjVAb19YaUA4Iy5eWixGSU5DZkRgZ11aZzkwQE1wXk1LcEkmdURDXT8hWFI8WkAjWlYoIlkqVVJrN0QvaSJwUltCIUR0UUs2Y05vKEIvUk1VKD9rbS9NQm5DamM3XloqOzpRXD5jLFVqN2JeXCZyP2I9YzlUXVY2TFlsVTBpOTtfUF42TTlQRWZJOyZwTjosc0VBVkMrcSpSSllBbCk3XERgJTYyP3BzXUYwTTFlSSsoZDpiRThxS0hmN2RPUGVWQTQ+cGshNTozVk1eWSNuTShDRGUxUFs8JEdbNDEkQk0kTk9uU3IuNU5OO1gzTTtQXU4xPV5VXzE/KC5FQ3BjSS00RCk6SkdoTk1eTEpeJEtmWjRZMF1DPlZzR0kiQT9LSzlkZkE0YiRwaWxwLmQrKFFxYUM4S0ZnOi11LTFwcjJpT0MxdWhmRFAqYzhrZSNxWCIxImciIjN0cmsoJlxWYlxPMys5aGUlSlRUbC4yL2I9LVhKNGdgKjEtPVMmI3RcZi8zc0h1PlYxV1ZXJSlMaSJPW2FeRGlGamMtPzhhYi5SNHBkN0ZUWjlIOTNbbGdnQ2FobjxTP09IQFdzLj8oPlgzXDVsa3BbJkRrbW5GNF5VWCM1ZFMvXT5DQF5PSUE2Rz9RVS5iaDhUaTo1KTE7KFUkXS1lPytOZ0ttKzUjcWJmK0JMRylOJWNQbVdEZyRcKC9lVTpHUmUsWS0mODwiSDsnWylbRjM+YVMzYD4vZj8hWStWJTg6WyI4W0VIZTtQaGVzLkpZJ2JfKDNJNE8pPFBIU0BFITtqLidfSTZcIz0lXS5VKUIvWjBiVDA7VFQ+WE5ZYUZYO109cyhHLyZibkBGZF4hUF1vLWBFZU9mcURjPE9iZlMvPElbbGtZcENkMW8rcyYkIVJuSnI+Q2FhTUdpJl05YmY7XmFncD5aW1RlW0diNmw0cC9iW0JhPypvIT8+SFI9OkAjKVdTQmJEOWI7KiJraUhXQ2RLOmZMIjIzZyQ9Uk1XZFoiZGBlNEZAPClWUHUqVCk2IzQiY2dXKW9BdWU8blheaTk3J1ljL1xFJWtyZXAhIWpgKi4uZkFLKHJBKV4kNHI9VFItKDNoP09YSU1bXURRLE5mQENXLGM9Li4lQz4nYHFSQTtFczUlPEdbaiosQUJ0SztxS1U3WSdxZCUhXkxiTE8zXUpfJ0wrbE1ARlFZNV9NYD5RcVVSMCxqT28zY3IiSSpTQiVxRCxXKSFuJmc/MV10bjUwSmdnPDQ9Ni9EMnBzUyUvZlBnUmhQcHJOVyVeM10/V2tQbmlKSz5WajxYbWczWl4xT19wQiUuaCw2KU5YSDciM15dJSkpREkoNk0/MSF1YWZiIl8zQ1BcPCRrIU1RbVFpSm0lMmNFSFVrNlxiLTpQZTwsPzVVbTZIVGNJWGwxalxfJzc1SysmV1lSKEooKltNa3RGJUc/M1MyJiIxTC0tTjZUJycsNEhpRTZEZE1ZMnNkZFNTUUhcSlhUOUk4T2AxMjVeaCFBLkVhIz44ZDNvYTx1SzJkXjg7ZSktNT0kNl1FUExYLG5xOEtYOWxkUi0rMTFXWipVKCpRXCVJXkZqSU4+RkJkW05aMmFUWS4/OF9UOFIuXW1iZl0hY2UsL1AiMUo+ZVRZXW5wYCtONCM9Q1UpIzRAUD1hN0doN25iJ3RVSk8+cGw1JHI2XFw2UFA5PG4lI2MxYSFRYUUvZGIlX2ZuYyZJR0ZEIWg6Mmw9Wj8xdCg1JDxIbCNNKVwpcWkkVlhuWEVhNzA0XzkmLiZyL1UnYE0yc0xobkc6cSMrNEUwcyo2VWtWWmRValZNUUZkMzlnNCtMNywqOUU+MzI3bSpkUmZMSkFqMnBbK1IjcHBYVzVbWnUlKkFDWF0hOkVGI0NaLHV1UF8jWG9lLzczdTJdRyw5KGFOVFxhUUpHNXRYXj1yUT9KOGAlKVhPbWQ9QGhbIV8+VSsnUGBSL21sTSVzVC42SkA8JGRNUCpDSW1URz4nJzpaWysiZis1V3RZX1BZWjBpRk9xXFMjTj1jNU05XCYyYEc0I0JwU0xQMV9uZyJNRzdnW0JEJClicUE+R184Zm9gKFJCOzd0NzhaYFd1VEBcSCVULChQS0ssJSFzUCgmWTRRLj5nWjNTLD1qNTE5RilQVW1tUDxhS3FMUm00WjtRZGosXls7bF5xPlFXV2BTVTsxa1Q/dUYmPSpjKzlYZDwxYnJKTGNGczpILSI9SidiVUQkMlQrWk9KUUY9XFA4Lzo6XktdVCU7MipSUSptVjdXbFNYa1tUIlkvOXB1TXFRRFBXTEg6SFIlRldvVzZUdSVFSllpLUAlKXNYaWBoUnImMmtqaHRbY0YiNWRPY3IxKG5ncCc4LyJzXSdqKTBnaDRVW2BSM1w+RGQvI2RdI0kiakZbaEspbCVdMm5KSU1WKytBcFxNRmJsVi5vJWhQbl1EV2t1XC5VTWFKVDsyUkMnKU1ERFlbNzM1MCZkZlBDSGFmZy1KIllWbjhzKCFESSdGYG06ODpvVDExYSIzYislLSNrRkdTQSFFSylOW0Rda1VJbFciPDNHSSlIQj10cSJpRHFfQU1ucG09VXM5KSpAWi1YVjxbRkVZcVYnTlJMP1QtZ0JcJCQ9VzlZNTJAU0JVXCZwO0JWMmk4KUtBaWQ4bipBPXVcPCo0IWM+JVA7YiViZzUrVCZrXSZeWGRVRXBbNlRGODxAWyxmTFxiJyRma3Q4YkpLQkQzKDBMS0JVXmBhQmxmViUuS2Bfa1VzdSJsOVxvS1EoPUVfUVAnNHNgM2MhMTY2Sik+WSpKUlNrU2JncSclVj4wNEReXWFoZzdSYGQ9aHNlMF45ZDxzM3Qlci46NitLUm4jbEEmLzRBKGQ6O1NBOig8Ul9yUGFEQHMpW2lpT11dTFozMHREdEQqOjU9MmVJP3JwNzthVmtdM0kvVG5OKiFiRHRqOj4/JXBAQFU8LihSbWplKzgyaDshSC85b0VfX1NdUz1KJTYuaDE5WV1zb0pcJi0lNzBIaEc1SWgvI0tWOjRlPSZuS2g9Ul5TXUJoZWhYI2hERFJgUUorIzI5JnBJTi9HdExYWi4kNDkxb0xJIXRNdC07SDdAIj5xMXQkYTg6MUVyfj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCAxMAowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDExMiAwMDAwMCBuIAowMDAwMDAwMjE5IDAwMDAwIG4gCjAwMDAwMDAzMzEgMDAwMDAgbiAKMDAwMDAwMDQ1MCAwMDAwMCBuIAowMDAwMDAwNjUzIDAwMDAwIG4gCjAwMDAwMDA3MjEgMDAwMDAgbiAKMDAwMDAwMTAwNiAwMDAwMCBuIAowMDAwMDAxMDY1IDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPGRhZTI4NDI5ZTkxYmYzMzk1ZTMzMmUyYzc4MjkxZTU2PjxkYWUyODQyOWU5MWJmMzM5NWUzMzJlMmM3ODI5MWU1Nj5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNyAwIFIKL1Jvb3QgNiAwIFIKL1NpemUgMTAKPj4Kc3RhcnR4cmVmCjQyMTAKJSVFT0YK";
+var NAME="Ankit_Patel_Resume.pdf";
+function bytes(){var s=atob(DATA),a=new Uint8Array(s.length);for(var i=0;i<s.length;i++)a[i]=s.charCodeAt(i);return a;}
+document.getElementById("dl").addEventListener("click",async function(){
+  try{
+    var d=window.claude&&await window.claude.use("downloads");
+    if(d){await d.save({filename:NAME,data:bytes()});return;}
+  }catch(e){}
+  try{
+    var u=URL.createObjectURL(new Blob([bytes()],{type:"application/pdf"}));
+    var a=document.createElement("a");a.href=u;a.download=NAME;document.body.appendChild(a);a.click();a.remove();
+    setTimeout(function(){URL.revokeObjectURL(u)},1000);
+  }catch(e){}
+});
+})();
+</script>
+</body>
+</html>
